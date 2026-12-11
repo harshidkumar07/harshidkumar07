@@ -6,7 +6,7 @@ I’m a Computer Science and Engineering undergraduate at Parul University, pass
 
 - 🎓 B.Tech in Computer Science and Engineering — Expected 2028
 - 💻 Interested in Software Engineering and Full-Stack Development
-- 🌱 Currently strengthening my skills in Java, JavaScript and backend development
+- 🌱 Focused on building scalable applications and improving my software development skills.
 - 🤖 Exploring the world of AI Engineering
 - 🚀 Building full-stack projects with React, Spring Boot and MySQL
 
