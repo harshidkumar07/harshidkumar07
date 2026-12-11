@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Harshidkumar 👋
 
-<!--
-**harshidkumar07/harshidkumar07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer | Software Developer | Exploring AI Engineering
 
-Here are some ideas to get you started:
+I’m a Computer Science and Engineering undergraduate at Parul University, passionate about building practical, user-focused applications and turning ideas into real-world software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech in Computer Science and Engineering — Expected 2028
+- 💻 Interested in Software Engineering and Full-Stack Development
+- 🌱 Currently strengthening my skills in Java, JavaScript and backend development
+- 🤖 Exploring the world of AI Engineering
+- 🚀 Building full-stack projects with React, Spring Boot and MySQL
+
+### Tech Stack
+
+**Frontend:** HTML, CSS, JavaScript, React, Angular, Bootstrap
+
+**Backend:** Java, Spring Boot, REST APIs, Spring Data JPA
+
+**Database:** MySQL, MongoDB
+
+**Tools:** Git, GitHub, Maven, VS Code, IntelliJ IDEA
+
+### Featured Projects
+
+- **AVATARA** — Luxury real estate platform
+- **VELORA** — Full-stack fine-dining restaurant platform
+- **MORROW & OAK** — Café ordering and delivery platform
+
+### A Little About Me
+
+I enjoy learning by building, solving practical problems, and continuously improving as a developer.
+
+*Turning ideas into real-world applications.*
